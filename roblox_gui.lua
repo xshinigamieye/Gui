@@ -26,7 +26,7 @@ Main.Parent = ScreenGui
 
 --// Title
 local Title = Instance.new("TextLabel")
-Title.Name = "Title"
+Title.Name = "Shinigami Trade Freeze"
 Title.Size = UDim2.new(1, 0, 0, 40)
 Title.BackgroundTransparency = 1
 Title.Text = "MY GUI"
@@ -54,9 +54,9 @@ local function CreateButton(name, text, position)
 end
 
 --// Create the three buttons
-local Button1 = CreateButton("Button1", "Button 1", UDim2.new(0, 20, 0, 50))
-local Button2 = CreateButton("Button2", "Button 2", UDim2.new(0, 20, 0, 95))
-local Button3 = CreateButton("Button3", "Button 3", UDim2.new(0, 20, 0, 140))
+local Button1 = CreateButton("Button1", "Trade Freeze", UDim2.new(0, 20, 0, 50))
+local Button2 = CreateButton("Button2", "Add Fruits", UDim2.new(0, 20, 0, 95))
+local Button3 = CreateButton("Button3", "Auto Accept", UDim2.new(0, 20, 0, 140))
 
 --// BUTTON ACTIONS
 --// Replace each URL with a direct URL to a Lua script you own/control.
@@ -65,17 +65,17 @@ local Button3 = CreateButton("Button3", "Button 3", UDim2.new(0, 20, 0, 140))
 
 Button1.MouseButton1Click:Connect(function()
     -- LOADSTRING SCRIPT 1
-    loadstring(game:HttpGet("https://example.com/script1.lua"))()
-end)
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/xshinigamieye/Zyth/refs/heads/main/Tradee"))()
+    end)
 
 Button2.MouseButton1Click:Connect(function()
     -- LOADSTRING SCRIPT 2
-    loadstring(game:HttpGet("https://example.com/script2.lua"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/xshinigamieye/Zyth/refs/heads/main/Tradee"))()
 end)
 
 Button3.MouseButton1Click:Connect(function()
     -- LOADSTRING SCRIPT 3
-    loadstring(game:HttpGet("https://example.com/script3.lua"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/xshinigamieye/Zyth/refs/heads/main/Tradee"))()
 end)
 
 --// DRAGGABLE GUI (drag using the title bar)
