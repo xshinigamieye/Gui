@@ -87,7 +87,6 @@ end
 --// TOGGLE 1
 CreateToggle("Toggle1", "Trade Freeze", 45, function(enabled)
     if enabled then
-            loadstring(game:HttpGet("https://raw.githubusercontent.com/xshinigamieye/Zyth/refs/heads/main/Tradee"))()
         print("Wait 10 minutes")
     else
         -- ADD YOUR FIRST SCRIPT'S OFF / CLEANUP CODE HERE
@@ -98,7 +97,6 @@ end)
 --// TOGGLE 2
 CreateToggle("Toggle2", "Add Fruits", 85, function(enabled)
     if enabled then
-            loadstring(game:HttpGet("https://raw.githubusercontent.com/xshinigamieye/Zyth/refs/heads/main/Tradee"))()
         -- ADD YOUR SECOND SCRIPT'S ON CODE HERE
         print("Wait 10 minutes")
     else
@@ -110,7 +108,6 @@ end)
 --// TOGGLE 3
 CreateToggle("Toggle3", "Auto Accept", 125, function(enabled)
     if enabled then
-            loadstring(game:HttpGet("https://raw.githubusercontent.com/xshinigamieye/Zyth/refs/heads/main/Tradee"))()
         -- ADD YOUR THIRD SCRIPT'S ON CODE HERE
         print("Wait 10 minutes")
     else
